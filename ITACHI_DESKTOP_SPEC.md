@@ -100,6 +100,7 @@ Include an emergency stop and confirmation for important actions.
 
 ## 13. Important Development Rule
 Do not create only a mockup or screenshot.
+Last update: Dec 29, 2026.
 
 Build real working features, integrate them, test them and document the actual results.
 
