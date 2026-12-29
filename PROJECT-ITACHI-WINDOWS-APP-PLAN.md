@@ -185,6 +185,7 @@ Record real test results and known limitations.
 ## 15. Final Product Goal
 
 Deliver a genuine Windows desktop AI assistant with voice interaction, automatic wake-word detection, persistent memory, Sharingan mode, a separate visual cursor, supported computer control, contextual visuals and secure integrations.
+Last update: Dec 29, 2026.
 
 The application must be usable, responsive, secure and tested.
 
