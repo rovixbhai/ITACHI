@@ -16,3 +16,4 @@ Phase 0 – Initial Setup
 
 ## Current Limitations
 - No working application or EXE has been built yet.
+update: Dec 29, 2026.
